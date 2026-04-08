@@ -1,0 +1,4 @@
+(executable
+ (name main)
+ (public_name whatwelost)
+ (libraries cmdliner what_we_lost yojson))
